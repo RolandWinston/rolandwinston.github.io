@@ -28,6 +28,38 @@
   ],
   "projects": [
     {
+      "id": "roots-field",
+      "name": "一路生花 · 标本手记版",
+      "category": "games",
+      "intro": "GGJ 比赛后更新，重新编排界面，重写中英文操作提示。",
+      "role": "游戏原作制作人、主策划、核心开发｜比赛后升级",
+      "contributions": [
+        "根据比赛正式版本重做菜单、游玩提示和地图编辑界面。"
+      ],
+      "results": [
+        "独立浏览器试玩与 Windows 版。"
+      ],
+      "capabilities": [
+        "交互与信息设计",
+        "游戏双语文案"
+      ],
+      "page": "games/roots-field.html",
+      "links": [
+        [
+          "浏览器试玩",
+          "games/roots-field.html"
+        ],
+        [
+          "Windows 下载",
+          "https://github.com/RolandWinston/rolandwinston.github.io/releases/download/roots-field-2026.12/Roots-Field-Windows.zip"
+        ],
+        [
+          "原作介绍",
+          "games/roots.html"
+        ]
+      ]
+    },
+    {
       "id": "time-decay",
       "name": "Time Decay · 时陨",
       "category": "games",
