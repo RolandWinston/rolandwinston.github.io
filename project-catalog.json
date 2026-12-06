@@ -1,5 +1,5 @@
 {
-  "updated_on": "2026-10-28",
+  "updated_on": "2026-12-06",
   "categories": [
     {
       "id": "games",
@@ -180,8 +180,8 @@
           "https://github.com/RolandWinston/MAICA-personal-pack"
         ],
         [
-          "AI 制作案例",
-          "documents/ai-workflow.pdf#page=9"
+          "项目介绍",
+          "projects/maica.html"
         ]
       ]
     },
@@ -280,7 +280,7 @@
       "id": "game-analysis",
       "name": "游戏案例拆解与数值分析",
       "category": "writing",
-      "intro": "以实际游玩和规则实验分析游戏体验，将玩法、养成、资源生产与数值取舍整理为可阅读的案例集合。",
+      "intro": "从五类玩法和《幻兽帕鲁》的成长系统，到积分赛与 Time Decay 的固定种子实验。",
       "role": "独立体验、分析与文档制作",
       "contributions": [
         "从玩家行为和目标拆解 5 类玩法，结合帕鲁的单人、朋友联机与专用服务器体验分析成长路径。",
@@ -288,7 +288,7 @@
         "设计积分赛规则模拟与 Time Decay 固定种子实验，保留规则、假设、反例和观察指标。"
       ],
       "results": [
-        "形成 23 页游戏策划分析案例集，以及数值策划案例集和配套表格。",
+        "整理游戏策划与数值实验两册，逐案区分观察、试验结果和提案。",
         "将游玩观察转成系统分析、修改提案与可复核的数值实验。"
       ],
       "capabilities": [
@@ -301,11 +301,11 @@
       "links": [
         [
           "游戏策划分析案例集",
-          "documents/game-design.pdf"
+          "game-design.html"
         ],
         [
           "数值策划案例集",
-          "documents/systems-and-balance.pdf"
+          "systems-balance.html"
         ]
       ]
     },
@@ -404,6 +404,65 @@
       ],
       "page": "projects/xiaozheng-community.html",
       "links": []
+    },
+    {
+      "id": "do-not-arrive",
+      "name": "Do Not Arrive · 远离终点",
+      "category": "games",
+      "intro": "一款使用 Playground 制作的驾驶座视角公路恐怖生存游戏。车辆自动向前驶入浓雾，玩家需要把住方向，在三分钟的追逐压力下兼顾雾中路况、后视镜异常与车内设备操作，撑到最后。",
+      "role": "Playground 游戏制作",
+      "page": "do-not-arrive.html",
+      "links": [
+        [
+          "立即试玩",
+          "https://playground.google/g/OBi9Nu"
+        ],
+        [
+          "游戏设计文档",
+          "do-not-arrive-gdd.html"
+        ]
+      ],
+      "contributions": [],
+      "results": [],
+      "capabilities": []
+    },
+    {
+      "id": "index-system",
+      "name": "Index 多 Agent 协作工作台",
+      "category": "ai",
+      "intro": "不同助手在项目房间里接力，简报、分工和交付记录留给下一次迭代。",
+      "role": "个人项目 · 产品设计",
+      "page": "index-system.html",
+      "links": [
+        [
+          "官网协作案例",
+          "index-system.html#ch-2"
+        ]
+      ],
+      "contributions": [],
+      "results": [],
+      "capabilities": []
+    },
+    {
+      "id": "world-games",
+      "name": "世界游戏格局与中国团队出海",
+      "category": "writing",
+      "intro": "按地区比较试发条件，查看发行方式、六个出海阶段和品类指标。",
+      "role": "游戏发行研究",
+      "page": "world-games.html",
+      "links": [
+        [
+          "区域选择",
+          "world-games.html#regions"
+        ],
+        [
+          "品类手册",
+          "world-games.html#genres"
+        ]
+      ],
+      "contributions": [],
+      "results": [],
+      "capabilities": []
     }
   ]
 }
