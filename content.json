@@ -1,10 +1,10 @@
 {
   "index.html": {
-    ".hero-intro": "我是施浩然，Roland，裁缝罗，随便哪个称呼都好。\nAI时代先锋军，已经让AI成为和手脚同等重要的外置器官。",
-    ".game-card:nth-child(1)>p:not([class])": "人生第一款游戏，探讨时间与金钱的对应关系，与人生究竟有多少时间属于自己。",
-    ".game-card:nth-child(2)>p:not([class])": "GGJ参赛作品，以Grow为题目，和同行七年的老伙计们一同奋战。48小时内推出第一款可发布的完善游戏。",
-    ".game-card:nth-child(3)>p:not([class])": "以命运三女神和福尔图纳为灵感，制作的艺术品类游戏，奈何本人技术能力和美术能力有限，效果也比较有限。",
-    "#maica .ai-content>p:not([class])": "接入角色对话，处理等待、超时和断连状态；组织人设、记忆、当前会话与历史归档，调整上下文和会话导出。",
+    ".hero-intro": "我是施浩然，也用 Roland 这个名字。现在在世纪鲲鹏做 AI 产品经理实习，负责游戏和 AI 应用出海。",
+    ".game-card:nth-child(1)>p:not([class])": "我的第一款游戏。玩家工作时挣来时间，买东西时花掉的也是自己剩下的时间。",
+    ".game-card:nth-child(2)>p:not([class])": "我和四位认识七年的朋友参加了主题为 Grow 的 GGJ，花 48 小时做出可以完整游玩的版本。",
+    ".game-card:nth-child(3)>p:not([class])": "我把命运三女神和福尔图纳的故事做成了交互原型，用丝线表现关系的建立和断裂。",
+    "#maica .ai-content>p:not([class])": "我把角色人设、长期记忆和当前对话接在一起，让玩家能接着上次的话题聊。遇到回复超时或断连，界面会显示当前状态。",
     "#workflow .ai-content>p:not([class])": "不同助手在项目房间里接力，简报、分工和交付记录留给下一次迭代。"
   }
 }

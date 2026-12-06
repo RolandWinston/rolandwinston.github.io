@@ -57,16 +57,16 @@
   },
   {
     "id": "game-design",
-    "name": "游戏策划分析案例集",
-    "kind": "案例资料",
+    "name": "玩法与系统设计",
+    "kind": "游戏策划分析",
     "url": "game-design.html",
     "version": "2026-12",
     "note": "在线阅读全文。"
   },
   {
     "id": "systems-and-balance",
-    "name": "数值策划案例集",
-    "kind": "案例资料",
+    "name": "数值策划案例",
+    "kind": "游戏策划分析",
     "url": "systems-balance.html",
     "version": "2026-12",
     "note": "在线阅读全文。"
@@ -105,7 +105,7 @@
   },
   {
     "id": "toolchain",
-    "name": "AI 工具与制作链路",
+    "name": "AI 工具与制作管线",
     "kind": "交互演示与项目",
     "url": "projects/tools.html",
     "version": "工单模板演示",
@@ -181,15 +181,15 @@
     "kind": "项目介绍",
     "url": "projects/novel.html",
     "version": "2026-10-19",
-    "note": "将小说创意、长篇修订与 AI 协作结合，围绕原稿事实、人物声音和对白保真组织写作、审校与版本交付。"
+    "note": "把小说创意、长篇修订和 AI 协作结合起来，守住原稿事实、人物语气和对白风格，组织写作、审校和版本交付。"
   },
   {
     "id": "project-game-analysis",
-    "name": "游戏案例拆解与数值分析",
+    "name": "游戏策划分析",
     "kind": "项目介绍",
     "url": "projects/game-analysis.html",
     "version": "2026-10-19",
-    "note": "以实际游玩和规则实验分析游戏体验，将玩法、养成、资源生产与数值取舍整理为可阅读的案例集合。"
+    "note": "结合实际游玩和规则实验分析游戏体验，把玩法、养成、资源生产和数值取舍整理成案例合集。"
   },
   {
     "id": "project-finance",
@@ -205,7 +205,7 @@
     "kind": "项目介绍",
     "url": "projects/vr-community.html",
     "version": "2026-10-19",
-    "note": "在 VRChat 公开房间进行引流和宣传，组织社群活动、展示模型，并开展产品转化与交付。"
+    "note": "在 VRChat 公开房间做引流和宣传，组织社群活动、展示模型，并跟进产品转化和交付。"
   },
   {
     "id": "project-xianyu-sales",
@@ -213,7 +213,7 @@
     "kind": "项目介绍",
     "url": "projects/xianyu-sales.html",
     "version": "2026-10-19",
-    "note": "通过与宿管沟通收集毕业生留下的计算器、耳机和体育用品，在闲鱼引流获客并出售，每年一次，持续两年。"
+    "note": "联系宿管收集毕业生留下的计算器、耳机和体育用品，在闲鱼引流获客并出售，每年一次，做了两年。"
   },
   {
     "id": "project-xiaozheng-community",
@@ -221,7 +221,7 @@
     "kind": "项目介绍",
     "url": "projects/xiaozheng-community.html",
     "version": "2026-10-19",
-    "note": "参与小挣青年社群运营，承担拉新和群维护工作。"
+    "note": "参与小挣青年社群运营，负责拉新和群维护。"
   },
   {
     "id": "vr-throw",
@@ -249,7 +249,7 @@
   {
     "id": "do-not-arrive-gdd",
     "name": "远离终点 · 完整 GDD",
-    "kind": "案例资料",
+    "kind": "GDD 游戏设计文档",
     "url": "do-not-arrive-gdd.html",
     "version": "2026-12",
     "note": "玩法、资产、压力曲线与验收场景。"
