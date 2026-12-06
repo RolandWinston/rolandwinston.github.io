@@ -1,0 +1,434 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>数值策划案例集 · Roland</title><style>:root{color-scheme:light;--paper:#f6f5f1;--surface:#fff;--ink:#1a242b;--muted:#4d5b65;--rule:#cbd2d1;--blue:#174760;--tint:#e8eff1;--rust:#944321;--serif:"Songti SC","STSong","SimSun",Georgia,serif;--sans:"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1.5rem}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.8 var(--sans);overflow-wrap:anywhere}a{color:var(--blue);text-underline-offset:.23em}a:hover{text-decoration-thickness:2px}button,select,input{font:inherit}button,select,.action{min-height:44px}a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #de852d;outline-offset:3px}.skip{position:absolute;left:12px;top:-120px;z-index:2;background:white;padding:10px}.skip:focus{top:12px}.wrap{width:min(1210px,91vw);margin:auto}header.top{border-bottom:1px solid var(--rule)}.top .wrap,.bottom,.buttons,.filters,.pills,.toc-mobile,.facts,.net,.marks{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}.top .wrap{justify-content:space-between;min-height:66px}.brand{font:700 17px var(--sans);letter-spacing:.12em;text-decoration:none;color:var(--ink)}.top nav{display:flex;flex-wrap:wrap;gap:18px}.top nav a{font-size:13px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.hero{padding:clamp(2.3rem,6vw,5.8rem) 0 2.4rem}.hero.grid{display:grid;grid-template-columns:1fr 1.05fr;gap:4%;align-items:center}.eyebrow,.subnote{color:var(--muted);font:650 .76rem/1.6 var(--sans);letter-spacing:.09em}.hero h1{font:650 clamp(2.6rem,5vw,5.5rem)/1.12 var(--serif);letter-spacing:-.045em;margin:.28em 0}.hero .lead{font-size:clamp(1rem,1.65vw,1.24rem);color:var(--muted);max-width:57ch}.buttons{gap:.6rem;margin:1.3rem 0}.action,.pills a,.pills button{display:inline-flex;align-items:center;justify-content:center;padding:.44rem .9rem;border:1px solid var(--rule);background:var(--surface);border-radius:3px;text-decoration:none;color:var(--blue);cursor:pointer;font-size:.92rem}.action.primary,.pills [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}.charts{display:grid;grid-template-columns:1.2fr 1fr;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:1.2rem auto 3rem}.chart{padding:1.25rem 1.5rem 1.25rem 0}.chart+.chart{padding-left:2rem;border-left:1px solid var(--rule)}.big{font:550 clamp(2.5rem,4.5vw,4rem)/1.15 Georgia,serif;font-variant-numeric:tabular-nums;color:var(--blue)}.big small{font:500 .88rem var(--sans);margin-left:.5rem}.bar{display:flex;height:8px;margin:.65rem 0}.bar i{background:#224e65}.bar i+i{background:#7f9da8}.bar i+i+i{background:#bc805d}.legend{font-size:.84rem;color:var(--muted)}.atlas-map{background:#173a4b;color:#f3f5ee;border-radius:4px;padding:.72rem}.atlas-map svg{display:block;width:100%;height:auto}.atlas-map path.land{fill:#698b93}.atlas-map svg a circle{fill:#e49d66;stroke:#ffe4bc;stroke-width:1.2}.atlas-map svg a:focus circle,.atlas-map svg a:hover circle,.atlas-map svg a.on circle{fill:white;stroke:#ffbb62;stroke-width:3}.atlas-map svg a{cursor:pointer}.map-foot{display:flex;justify-content:space-between;gap:1rem;font-size:.74rem;letter-spacing:.08em;color:#d9e8e7}.layout{display:grid;grid-template-columns:minmax(150px,200px) minmax(0,1fr);align-items:start;gap:clamp(2rem,5vw,6rem);padding-bottom:4rem}.toc{position:sticky;top:1rem;border-top:2px solid var(--blue);padding:.8rem 0;max-height:calc(100vh - 2rem);overflow:auto}.toc>a{display:block;line-height:1.5;padding:.55rem .3rem .55rem .55rem;border-left:2px solid transparent;text-decoration:none;color:var(--muted);font-size:.9rem}.toc>a.active{border-color:var(--rust);color:var(--ink);font-weight:650}.maincol{min-width:0}.article{border-top:1px solid var(--rule);padding:1.5rem 0 2.1rem}.article h2{font:650 clamp(1.55rem,2.8vw,2.5rem)/1.35 var(--serif);margin:.2rem 0 1.1rem}.article h3{font-size:1.22rem;margin:1.5rem 0 .5rem}.article h4{font-size:1rem}.article p,.article li{max-width:78ch}.article p{margin:.7rem 0}.article ul,.article ol{padding-left:1.55em}.article strong{font-weight:680}.article blockquote,.note{margin:1rem 0;padding:.65rem 1rem;border-left:3px solid var(--rust);background:var(--tint)}.scroll-table{overflow:auto;max-width:100%;margin:1rem 0}.scroll-table table{border-collapse:collapse;width:100%;font-size:.9rem;line-height:1.55}th,td{text-align:left;border-bottom:1px solid var(--rule);padding:.55rem .65rem;font-variant-numeric:tabular-nums}th{background:var(--tint);color:var(--ink)}code{font-size:.9em;background:var(--tint);padding:.07em .24em}figure{margin:0}.stagebox,details.entry,.compare-box,.room,.reading-card{background:var(--surface);border:1px solid var(--rule);border-radius:4px;padding:1rem 1.35rem;margin:.6rem 0}.entry h3{margin:0;font-size:1.08rem;display:inline}.entry summary{cursor:pointer;padding:.45rem 0;font-weight:650}.entry summary::marker{color:var(--rust)}.pills{gap:.45rem;margin:.8rem 0}.pills a,.pills button{min-height:44px;font-size:.87rem}.filters label{font-size:.86rem;font-weight:600}.filters select,.filters input{display:block;max-width:100%;width:100%;padding:.35rem .56rem;border:1px solid var(--rule);background:var(--surface);color:var(--ink);border-radius:3px}.compare-grid,.cols,.mechanics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.compare-box h3{margin-top:0}.compare-grid:empty{display:none}.progressbar{position:fixed;z-index:5;top:0;left:0;height:3px;background:#bf774b;width:0;pointer-events:none}.region[hidden],.entry[hidden]{display:none}.supplement{font-size:.92rem}.official{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:.65rem}.official a{display:block;padding:.7rem;border:1px solid var(--rule);background:var(--surface)}.check{display:flex;gap:.5rem;align-items:center;min-height:44px;font-size:.9rem;color:var(--blue)}.check input{width:1.2em;height:1.2em}.room{padding:1.4rem;background:var(--tint)}.room strong{display:block;font-size:1.3rem}.marks span{padding:.35rem .7rem;background:var(--surface);border:1px solid var(--rule)}.bottom{border-top:1px solid var(--rule);padding:1.4rem 0 2.25rem;justify-content:space-between}.game{--paper:#121a22;--surface:#1a2732;--ink:#f2eee4;--muted:#c5c8c5;--rule:#40505c;--blue:#ecc48a;--rust:#d99b52;--tint:#243847}.game .primary{background:#e5ad70;color:#181c23}.cover img{width:100%;display:block;border-radius:4px}.cover figcaption{font-size:.78rem;color:var(--muted);margin-top:.4rem}.case{--paper:#f8f9fa;--blue:#1c4b76}.case .maincol{max-width:820px}.case .article{font-size:1.02rem}.toc-mobile{display:none}.game .hero.grid{grid-template-columns:1fr 1fr}.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}.settings{margin:1rem 0}.progress-note{font-size:.84rem;color:var(--muted)}@media(max-width:800px){.layout,.hero.grid,.game .hero.grid{grid-template-columns:1fr;gap:1rem}.toc{display:none}.toc-mobile{display:block;margin:1rem 0 1.2rem}.toc-mobile summary{cursor:pointer;min-height:44px}.toc-mobile nav{display:flex;flex-wrap:wrap;gap:.6rem 1rem}.hero{padding-top:2rem}.top .wrap{padding:.45rem 0}.charts{margin-bottom:1.3rem}.top nav{gap:.75rem}.scroll-table table{min-width:min(480px,150vw)}.scroll-table th:first-child,.scroll-table td:first-child{position:sticky;left:0;background:var(--surface);min-width:4.5em;max-width:40vw}.article{padding:1.3rem 0}.atlas-map{max-width:590px}.hero h1{max-width:19em}}@media(max-width:520px){.compare-grid,.mechanics,.cols{grid-template-columns:1fr}.charts{grid-template-columns:1fr}.chart+.chart{border-left:0;border-top:1px solid var(--rule);padding:.8rem 0}.chart{padding:.8rem 0}.hero h1{font-size:2.45rem}.wrap{width:91%}.filters{gap:.6rem}.filters label{max-width:100%}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}@media(prefers-color-scheme:dark){body.atlas{--paper:#18252b;--surface:#202f36;--ink:#eef1eb;--muted:#bfcbc9;--rule:#46585b;--blue:#abd5dd;--tint:#2c4147;--rust:#f1aa76}.atlas .pills [aria-pressed=true]{color:#172329}}@page{size:A4;margin:15mm}@media print{header.top,.toc,.toc-mobile,.progressbar,.buttons,.filters,.pills,.check,.bottom,.settings,.map-foot,.skip,.compare-grid,.sr,.progress-note{display:none!important}.wrap,.maincol,.layout,.hero.grid,.game .hero.grid{width:100%;max-width:none;display:block}.hero{padding:.3rem 0}.hero h1{font-size:30pt}.hero .lead{font-size:11pt}.article{padding:.45rem 0}.article h2{font-size:17pt}.article h3{font-size:13pt}.article p,.article li{max-width:none}body,body.game,body.atlas{background:white;color:#17252a;font-size:10pt;--paper:white;--surface:white;--ink:#17252a;--muted:#394950;--tint:#edf2f3;--blue:#174760;--rule:#a8b6b8}.scroll-table{overflow:visible}.scroll-table table{font-size:8pt;min-width:0}tr,h2,h3,h4,summary{break-inside:avoid}h2,h3,h4,summary{break-after:avoid}thead{display:table-header-group}.region[hidden],.entry[hidden]{display:block!important}.stagebox,.entry{border:0!important;padding:.3rem 0!important;margin:0!important}.atlas-map{max-width:90mm}a{color:inherit;text-decoration:none}.cover img{max-width:100mm}.charts{margin:0}.hero.grid .room{display:none}.big{font-size:20pt}}
+.atlas .hero h1 span{display:block}.atlas .hero h1{font-size:clamp(2.1rem,4.75vw,4.9rem)} @media(max-width:520px){.atlas .hero .buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:330px}.atlas .hero h1{font-size:clamp(2rem,9.1vw,2.65rem)}}</style><body class="case"><a class="skip" href="#content">跳到正文</a><div class="progressbar" id="read-progress"></div><header class="top"><div class="wrap"><a class="brand" href="index.html">ROLAND 施浩然</a><nav aria-label="网站导航"><a href="index.html">个人主页</a><a href="projects.html">作品目录</a><a href="links.html">试玩与资料</a></nav></div></header><main id="content" class="wrap"><div class="hero"><div><div class="eyebrow">施浩然  /  游戏设计研究</div><h1>数值策划案例集</h1><p class="lead">施浩然（2026 年 9 月）——通过“石头剪刀布短赛程积分赛”与“TimeDecay v0.95.6 时间经济”两则案例，展示从单项奖励改变策略分布，到多套资源共同限制玩家选择的数值拆解、仿真验证与边界界定。</p><div class="buttons"><a class="action" href="documents/systems-and-balance.pdf">下载本册 PDF ↗</a><a class="action" href="balance-tables.xlsx">下载六张实验工作表 ↗</a><a class="action" href="game-design.html">阅读游戏策划案例 ↗</a></div></div></div><details class="toc-mobile"><summary>本页目录</summary><nav><a href="#case-1">案例总览与边界声明</a><a href="#case-2">一、石头剪刀布积分赛：奖励偏置与赛程边界</a><a href="#case-3">二、TimeDecay v0.95.6：多套时间资源与经济节奏</a><a href="#case-4">三、配套工作表与可复现材料</a></nav></details><div class="layout"><nav class="toc" aria-label="章节目录"><span class="eyebrow">本页目录</span><a href="#case-1">案例总览与边界声明</a><a href="#case-2">一、石头剪刀布积分赛：奖励偏置与赛程边界</a><a href="#case-3">二、TimeDecay v0.95.6：多套时间资源与经济节奏</a><a href="#case-4">三、配套工作表与可复现材料</a></nav><div class="maincol"><section class="article" id="case-1"><h2>案例总览与边界声明</h2><p>本册收录两则独立数值案例，重点呈现规则参数、计算公式、批量仿真对照与失效反例；玩法与品类分析另见《游戏策划分析案例集》。两案数据均明确区分“已验证的规则/仿真事实”与“尚未实测的调整提案”，所有数值单位随表格标明。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>案例编号</th>
+<th>案例性质与对象</th>
+<th>核心验证命题</th>
+<th>交付与复现材料</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>C04 积分赛</td>
+<td>策划笔试规则练习（无真人实测）</td>
+<td>提高“布”的胜场奖励，检验“剪刀”在短赛程中的胜率、晋级优势及失效条件</td>
+<td>收益矩阵、6 组蒙特卡洛模拟、Python 可复跑脚本</td>
+</tr>
+<tr>
+<td>C05 TimeDecay</td>
+<td>既有项目 v0.95.6 数值规则分析</td>
+<td>个人分钟兼作余额与生命时长，检验调频、工作、债务、市场与赌场的系统取舍</td>
+<td>规则公式、Godot 4.7.2 批量实验数据、补充 Excel</td>
+</tr>
+</tbody></table></div>
+</section>
+<section class="article" id="case-2"><h2>一、石头剪刀布积分赛：奖励偏置与赛程边界</h2><h3>规则框架与收益矩阵</h3>
+<p>题目要求从 100 人中选出前 10 名：在保留石头、剪刀、布原有克制关系和公开规则的前提下，提高剪刀胜率，并让更多常出剪刀的玩家晋级。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>规则项</th>
+<th>候选方案参数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>初始状态</td>
+<td>100 人参赛，每人初始 100 分，手势可重复使用</td>
+</tr>
+<tr>
+<td>配对机制</td>
+<td>每轮对存活者公开随机配对，每人至多出赛一场</td>
+</tr>
+<tr>
+<td>出牌流程</td>
+<td>双方秘密锁定手势后同时揭示</td>
+</tr>
+<tr>
+<td>胜负结算</td>
+<td>布胜转移 30 分；剪刀或石头胜转移 5 分；平局 0 分</td>
+</tr>
+<tr>
+<td>余额截断</td>
+<td>最多转移负方现有余额，余额归零即淘汰退出</td>
+</tr>
+<tr>
+<td>场数上限</td>
+<td>每轮对局数不超过存活人数一半向下取整，且不超过存活人数减 10</td>
+</tr>
+<tr>
+<td>结束与晋级</td>
+<td>最多进行 20 轮；若存活仅剩 10 人则提前结束，按余额取前 10，边界同分公开抽签</td>
+</tr>
+</tbody></table></div>
+<p>统一规则、同等初始分与随机配对构成程序公平，手势收益则被刻意设为非对称。分组算法、结算记录与赛程在开赛前全部公开，赛中不因进程临时修改规则。除积分倍率外，赛程轮数上限本身也是核心调节参数。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>己方 \ 对方</th>
+<th>对方剪刀</th>
+<th>对方石头</th>
+<th>对方布</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>剪刀</td>
+<td>0</td>
+<td>−5</td>
+<td>+5</td>
+</tr>
+<tr>
+<td>石头</td>
+<td>+5</td>
+<td>0</td>
+<td>−30</td>
+</tr>
+<tr>
+<td>布</td>
+<td>−5</td>
+<td>+30</td>
+<td>0</td>
+</tr>
+</tbody></table></div>
+<p>设对手出剪刀、石头、布的概率分别为 s、r、p，则三类手势的单局期望净收益分别为：剪刀 5p − 5r，石头 5s − 30p，布 30r − 5s。由此可见，修改积分不会改变克制关系；若对手始终均匀随机出牌，剪刀胜率仍为 1/3。高额的“布”奖励只有在成功吸引更多人出布时，才会间接抬高剪刀的单次胜率。</p>
+<h3>行为假设与长期均衡对照</h3>
+<p>为检验该因果链在有限轮次内的稳定性，仿真设定每届 100 人由三类假设角色组成：70 名奖励响应者、15 名初始随机者、15 名反制者。</p>
+<p>当布的高奖励倍率 m = 6 时，奖励响应者首轮出布概率设为 0.33 + 0.10 × (m − 1) = 0.83，剪刀与石头均分剩余概率；反制者按 q = 0.7 × 0.83 + 0.3 ÷ 3 估计全场出布占比，其剪刀初始概率设为 0.33 + 0.7 × (q − 0.33) = 0.5757，其余两种均分；同奖励对照组中全员均匀出牌。每轮结束后，若某手势全场占比超过 50%，记超出部分为 d：下轮从该手势扣除 0.2d、从第三手势扣除 0.5d 并转给克制手势（扣除不超过现有概率）。主模型中全体玩家参与更新，“15 人始终随机”另列敏感性试验。须说明，上述角色仅为仿真行为假设，不代表真实玩家群体划分或已测心理参数。</p>
+<p>作为理论对照，在无限重复且无余额截断的零和矩阵中，内点混合纳什均衡为剪刀 75%、石头 12.5%、布 12.5%，此时剪刀单次胜率反降至 12.5%。这从博弈论上提前给出了预警：短赛程中出现的剪刀优势并不具备长期稳定性。</p>
+<h3>六组模拟结果与反例分析</h3>
+<p>每组配置均运行 2,000 届、每届 100 人；主随机种子为 20260929，换种子复测为 20260930。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>试验设置</th>
+<th>剪刀胜率</th>
+<th>前十剪刀使用率</th>
+<th>前十常出剪刀者（场均）</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>同奖励 / 20 轮</td>
+<td>33.28%</td>
+<td>33.26%</td>
+<td>5.20 人</td>
+</tr>
+<tr>
+<td>布 30 / 20 轮（主模型）</td>
+<td>50.65%</td>
+<td>66.50%</td>
+<td>7.93 人</td>
+</tr>
+<tr>
+<td>换种子 / 20 轮</td>
+<td>50.60%</td>
+<td>66.95%</td>
+<td>7.97 人</td>
+</tr>
+<tr>
+<td>布 30 / 99 轮</td>
+<td>36.08%</td>
+<td>28.86%</td>
+<td>1.14 人</td>
+</tr>
+<tr>
+<td>15 人始终随机 / 20 轮</td>
+<td>53.47%</td>
+<td>56.88%</td>
+<td>7.08 人</td>
+</tr>
+<tr>
+<td>全员始终随机 / 20 轮</td>
+<td>33.33%</td>
+<td>31.83%</td>
+<td>4.61 人</td>
+</tr>
+</tbody></table></div>
+<p>在 20 轮主模型下，剪刀胜率达 50.65%（按整届聚类的近似 95% 置信区间为 50.55% 至 50.75%）；常出剪刀者晋级率为 14.68%，其余玩家为 4.51%（“常出”按赛后实际剪刀使用率大于 1/3 界定，存在策略自选择）。换种子复测结果几乎重合，说明短赛程优势在既定模型下可稳定复现。</p>
+<p>但两组反例同时划清了方案的失效边界：第一，当赛程拉长至 99 轮，反制演化逐步消化前期布潮，剪刀胜率跌回 36.08%，前十剪刀使用率降至 28.86%，前十常出剪刀者从 7.93 人锐减至 1.14 人；第二，当全员保持完全随机时，剪刀胜率为 33.33%，积分偏置无法驱动出牌偏移。</p>
+<h3>判定口径与真人试赛提案</h3>
+<p>评估此类规则改动不能只盯单一胜率，须同步核对出牌分布、得分与晋级口径：</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>核心指标</th>
+<th>统计口径</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>剪刀胜率</td>
+<td>剪刀获胜总次数 ÷ 剪刀出牌总次数（平局计入分母）</td>
+</tr>
+<tr>
+<td>个人使用率</td>
+<td>个人出剪刀次数 ÷ 实际参赛场数（轮空不计，淘汰前记录保留）</td>
+</tr>
+<tr>
+<td>前十使用率</td>
+<td>先计算每位晋级者的个人使用率，再取算术平均</td>
+</tr>
+<tr>
+<td>常出剪刀者</td>
+<td>个人剪刀使用率大于 1/3；前十人数按每届统计后取平均</td>
+</tr>
+<tr>
+<td>组别晋级率</td>
+<td>该组进入前十总人数 ÷ 该组参赛总人数</td>
+</tr>
+<tr>
+<td>95% 置信区间</td>
+<td>以整届比赛为统计单位，对胜率比值做聚类近似估计</td>
+</tr>
+</tbody></table></div>
+<p><strong>验证提案（待实测）</strong>：若要真正落地该赛制，上线前应先开展小规模真人试赛，完整记录每轮手势、余额、配对与玩家中途调整策略的原因。判定顺序应为：先验证高奖励是否真实拉高了“布”的使用率，再核验剪刀胜率、得分与晋级表现是否同步改善。实验时须先固定奖励与赛程再采集数据；赛后按出牌分组只能反映相关性，若需验证策略因果效果，应在相同随机配对条件下做策略预分配对照。</p>
+</section>
+<section class="article" id="case-3"><h2>二、TimeDecay v0.95.6：多套时间资源与经济节奏</h2><h3>三种时间成本与结算边界</h3>
+<p>TimeDecay 的数值核心是将“个人时间”同时绑定生存余量与支付货币，并与“世界时间”“钟芯完整度”构成三重约束，驱动“选择调频 → 工作或等待 → 余额与状态变化 → 偿债或再投入”的循环。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>资源与单位</th>
+<th>主要增加方式</th>
+<th>主要消耗方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>个人时间 / 分钟</td>
+<td>工资、出售物品、赌局结算、资产收益</td>
+<td>待机自然流逝、购买、下注、显式行动支付</td>
+</tr>
+<tr>
+<td>世界时间 / 分钟</td>
+<td>现实流逝与长行动推进</td>
+<td>推进日程、利息累积、市场日期与状态结算</td>
+</tr>
+<tr>
+<td>钟芯完整度 / 点</td>
+<td>维修恢复</td>
+<td>低频、超频、停机及异常状态消耗</td>
+</tr>
+</tbody></table></div>
+<p>基础时间口径为：开局初始个人时间 1,440 分钟；1 游戏日等于 1,440 世界分钟；1 资产年固定为 360 天，即 518,400 世界分钟。正常待机时，每流逝 1 世界分钟同步消耗 1 个人分钟，调频倍率仅改变对应的个人时间流速。</p>
+<p>需特别区分工作结算的代码边界：<code>time_system.gd</code> 仅对 <code>passive</code> 来源扣除自然流逝，而工作推进世界时间并在完工时统一结算收入，因此试算时不能再从工作工资中重复扣除“工时 × 调频倍率”。但工作仍会消耗角色状态、磨损钟芯，并触发世界时间对应的利息、市场切日与状态结算。</p>
+<p>本案分析严格基于 v0.95.6 版本规则，工作、调频、市场与赌场核心源码的文件哈希与既有实验清单一致；后文市场与赌场实测数据采自 2026 年 9 月 29 日保存的 Godot 4.7.2 批量实验批次。</p>
+<h3>调频与工资：收益、磨损与晋升隐患</h3>
+<p>在等级 0、已睡足 6 小时、无额外状态与随机事件的标准班（480 世界分钟）条件下，五档调频的收益与磨损对比如下：</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>调频模式</th>
+<th>工资倍率</th>
+<th>标准班收入 / 分钟</th>
+<th>8 小时钟芯磨损 / 点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>正常 1.0</td>
+<td>1.00</td>
+<td>420</td>
+<td>0</td>
+</tr>
+<tr>
+<td>低频 0.5</td>
+<td>0.82</td>
+<td>344</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td>低频 0.1</td>
+<td>0.82</td>
+<td>344</td>
+<td>20.0</td>
+</tr>
+<tr>
+<td>超频 2.0</td>
+<td>1.12</td>
+<td>470</td>
+<td>5.6</td>
+</tr>
+<tr>
+<td>超频 10.0</td>
+<td>2.08</td>
+<td>874</td>
+<td>28.0</td>
+</tr>
+</tbody></table></div>
+<p>收入计算公式为：<code>ROUND(基础收入 × 状态倍率 × 调频工资倍率 × (1 + 0.1 × 职级))</code>，睡眠不足时工资再乘 0.8。其中超频工资倍率为 <code>1 + 0.12 × (倍率 − 1)</code>，每世界小时钟芯磨损为 <code>0.35 × 倍率</code>；低频工资倍率固定为 0.82，每世界小时钟芯磨损为 <code>0.25 ÷ 倍率</code>。因此低频 0.5 与 0.1 的单班名义工资完全相同，取舍点不在薪资本身，而在待机流逝速率与钟芯损耗速度。</p>
+<p><strong>机制观察与隐患</strong>：调频不能只比单班工资。其一，超频工作每次额外获得 1 次嘉奖，累计 10、30、50 次解锁后续职级；由于以最低合格超频完成短班同样计次，须排查晋升节奏是否诱导玩家反复刷短班。其二，钟芯完整度跌破 60 点和 30 点时，会分别触发一次维生 −25、精神 −30 的阈值惩罚；高倍率超频的单班高薪一旦跨过损伤线，实际净收益必须把后续维修费与恢复休息时间纳入完整日程一并核算。</p>
+<h3>债务复利与资产回款的节奏错配</h3>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>金融 / 资产项</th>
+<th>核心参数</th>
+<th>结算与回款规则</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>合同债务</td>
+<td>初始 518,400 分钟；有效年利率 20%</td>
+<td>余额 × 1.2^(经过天数 ÷ 360)</td>
+</tr>
+<tr>
+<td>银行贷款</td>
+<td>43,200 分钟；有效年利率 12%</td>
+<td>360 天期限内复利，到期转入合同处理</td>
+</tr>
+<tr>
+<td>工厂</td>
+<td>购入 4,147,200 分钟；名义年收益 10%</td>
+<td>每持有满 360 天整笔回款 414,720 分钟</td>
+</tr>
+<tr>
+<td>房产</td>
+<td>购入 20,736,000 分钟；名义年收益 6%</td>
+<td>每 30 天按基准租金 103,680 分钟 × 状况系数结算</td>
+</tr>
+</tbody></table></div>
+<p>复利计算必须统一采用游戏 360 天年口径。在零还款状态下，合同债务 30 天约增至 526,336.4 分钟，满 360 天增至 622,080 分钟。</p>
+<p><strong>现金流观察与试算边界</strong>：表面上看，20% 的合同债务成本远高于工厂 10% 与房产 6% 的名义收益率，但实际流程中玩家往往没有足够本金直接置产，因此首要校验的是日常工资、借贷与还款阶段能否衔接，而非静态套利。更隐蔽的风险在于回款节奏错配：债务利息随世界时间连续增长，工厂却按整年回款、房产按 30 天回款，玩家极易在总资产账面上升的同时先出现个人时间枯竭。需说明，补充 Excel 中工厂按完整年度、房产按完整 30 天统计回款，房产状况系数设为可编辑常量，未纳入逐年磨损、维修或变卖，定位为现金流节奏核对工具。</p>
+<p><strong>测试提案</strong>：固定起始余额，并行模拟“提前还债”“持有现金”“购置资产”三条路径，追踪最低可用余额、到期违约次数、维修支出与回款空窗期，用以标定流动性安全垫。</p>
+<h3>市场强制反转带来的选择收敛</h3>
+<p>在 30 天周期内，采用 1,000 个随机种子（410001–411000）对食物交易策略进行批量回测。实验条件：初始余额 1,440 分钟，单次投入可用资金 50%；信号依据第 1 天后的两次严格价格变化触发，信号仓位次日平仓。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>30 天交易策略</th>
+<th>平均交易盈亏 / 分钟</th>
+<th>95% 置信区间 / 分钟</th>
+<th>盈利样本占比</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>持有现金</td>
+<td>0.00</td>
+<td>0.00 至 0.00</td>
+<td>0.0%</td>
+</tr>
+<tr>
+<td>买入持有</td>
+<td>157.70</td>
+<td>135.66 至 179.73</td>
+<td>60.7%</td>
+</tr>
+<tr>
+<td>两连跌后买入</td>
+<td>365.92</td>
+<td>355.38 至 376.46</td>
+<td>99.7%</td>
+</tr>
+<tr>
+<td>两连涨后买入</td>
+<td>−344.35</td>
+<td>−350.65 至 −338.06</td>
+<td>0.0%</td>
+</tr>
+</tbody></table></div>
+<p>同一随机种子配对比较显示，“两连跌后买入”较“买入持有”平均多赚 208.23 分钟（95% 置信区间 181.33 至 235.12），且盈利样本占比高达 99.7%；“两连涨后买入”则 0% 盈利。本批次仅统计交易盈亏，排除了自然耗时、生存消耗、债务、随机事件与日常消费。</p>
+<p><strong>成因与调整提案</strong>：这一极端分化源于规则限定“连续同向涨跌最多两次”——连续两次下跌后下一次必然转涨，两连涨后必然转跌。玩家一旦识破该硬上限，纯价格序列就会取代新闻信息，导致市场玩法迅速收敛为机械套利。建议在相同价格边界与初始资金下，对照测试“第三次强制反转”与“第三次提高反转概率”，观察套利收益、最大回撤与新手亏损变化：若该机制意在充当新手教学信号，可予以保留；若目标是维系持续决策张力，则应削弱确定性答案。</p>
+<h3>赌场固定入场费对策略收益的挤压</h3>
+<p>赌场批次同样采用每项 1,000 个随机种子，盈亏单位均为个人分钟。单局采用新牌堆，连续局保留牌靴且最多进行 100 局；当剩余余额不足以同时覆盖固定注额、60 分钟入场费与 10 分钟保留余额时停止（连续局停止不等于破产）。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>策略 / 固定注额（分钟）</th>
+<th>单局牌局毛盈亏</th>
+<th>扣入场费后净盈亏</th>
+<th>连续局中位轮数</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>17 点停牌 / 60</td>
+<td>−1.23</td>
+<td>−61.23</td>
+<td>21</td>
+</tr>
+<tr>
+<td>看明牌决策 / 60</td>
+<td>−0.27</td>
+<td>−60.27</td>
+<td>22</td>
+</tr>
+<tr>
+<td>使用窥牌 / 60</td>
+<td>+0.45</td>
+<td>−59.55</td>
+<td>22</td>
+</tr>
+<tr>
+<td>看明牌决策 / 300</td>
+<td>−1.35</td>
+<td>−61.35</td>
+<td>12</td>
+</tr>
+<tr>
+<td>使用窥牌 / 300</td>
+<td>+2.25</td>
+<td>−57.75</td>
+<td>13</td>
+</tr>
+<tr>
+<td>使用窥牌 / 720</td>
+<td>+5.40</td>
+<td>−54.60</td>
+<td>2</td>
+</tr>
+</tbody></table></div>
+<p>实测表明，每局固定扣除 60 分钟入场费完全压过了牌局内的策略差距。在 60 注额下，使用窥牌比看明牌决策平均仅改善 0.72 分钟（配对 95% 区间 0.20 至 1.24），扣除入场费后仍平均净亏 59.55 分钟。低注额对局主要被固定费用稳定抽干；提高注额至 720 虽能把毛盈亏推高到 +5.40 分钟，却因方差放大令连续局中位轮数骤降至 2 轮，净盈亏依然为 −54.60 分钟。</p>
+<p>需界定实验边界：本批次排除了教学强制输局、玩家思考耗时、自然流逝、警戒剧情与死亡循环，窥牌数据仅计入牌局收益，警戒代价须在完整流程试验中单独核算。</p>
+<p><strong>收费结构测试提案</strong>：建议在同一牌靴逻辑下对比“每局固定收费”“按注额比例收费”与“进入会话一次性收费”三种方案，分别记录单位世界时间净损失、玩家可承受轮数、策略间收益差，以及玩家在下注前能否准确预估真实成本。</p>
+</section>
+<section class="article" id="case-4"><h2>三、配套工作表与可复现材料</h2><p>所有公式试算与仿真结果按“可编辑参数表 + 锁定实验汇总 + 证据溯源”三层归档，便于策划或发行同行核对与复跑。</p>
+<div class="scroll-table" tabindex="0" role="region" aria-label="数据表"><table>
+<thead>
+<tr>
+<th>Excel 工作表</th>
+<th>核心内容与可编辑范围</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>积分赛模型</td>
+<td>奖励参数、对手概率分布、收益矩阵与期望净收益（可编辑重算）</td>
+</tr>
+<tr>
+<td>积分赛模拟</td>
+<td>6 组锁定模拟结果、样本量与指标口径（改行为模型或赛程须重跑脚本替换）</td>
+</tr>
+<tr>
+<td>TD工作调频</td>
+<td>6 种岗位、5 档调频、睡眠状态与职级工资联动计算</td>
+</tr>
+<tr>
+<td>TD债务投资</td>
+<td>无还款复利债务曲线、工厂年度与房产月度回款节奏</td>
+</tr>
+<tr>
+<td>TD市场赌场</td>
+<td>4 组市场策略与 9 组赌场策略的批量实验汇总</td>
+</tr>
+<tr>
+<td>来源与口径</td>
+<td>证据路径、版本号、参数含义与更新方式说明</td>
+</tr>
+</tbody></table></div>
+<p><strong>数据与工程溯源</strong>：积分赛题目源自笔试题《休闲策划笔试题施浩然.docx》，模拟通过 Python 与 NumPy 编写的 <code>experiments/simulate_rps.py</code> 生成 <code>simulation_results.json</code>，代码内锁定 6 组试验配置。TimeDecay 规则核对基于工程 <code>TimeDecay_v083_Godot_471_Verified</code>（v0.95.6），<code>td_evidence/source</code> 收录了工作、调频、市场、债务与时间结算核心源码及数值索引；既有批量实验归档于 <code>tools/balance/results/v0956_baseline_1000</code>（含 CSV、<code>summary.json</code>、<code>manifest.json</code> 及种子清单），Godot 4.7.2 批次共执行 747,407 项检查，失败数为 0。<code>current_hash_check.json</code> 保留逐文件哈希比对记录：存档、界面文案、主界面与启动脚本虽有迭代，但数值核心文件保持一致，完整工程 README 另载有复跑入口。</p>
+</section></div></div></main><footer class="bottom wrap"><a href="index.html">← Roland 个人主页</a><a href="game-design.html">阅读另一本案例集 ↗</a></footer><script>(async function interactions(){
+ const root=document.documentElement, get=id=>document.getElementById(id), list=sel=>Array.from(document.querySelectorAll(sel));
+ const sections=list('section.article[id]'), toc=list('.toc a');
+ function updateProgress(){const space=root.scrollHeight-innerHeight;get('read-progress').style.width=(space>0?Math.min(100,scrollY/space*100):0)+'%';const current=sections.filter(s=>s.getBoundingClientRect().top<innerHeight*.34).pop()||sections[0];toc.forEach(a=>a.classList.toggle('active',a.hash==='#'+current?.id));}
+ addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+ const regionBox=get('region-list'), allRegions=list('details.region');
+ if(regionBox){
+   const choices=list('[data-choose]'), selected=new Set(),compare=get('comparison');
+   function selectRegion(id){const chosen=get(id);if(!chosen)return;for(const item of allRegions)item.open=item===chosen;choices.forEach(a=>{const active=a.dataset.choose===id;a.setAttribute('aria-pressed',String(active));a.classList.toggle('on',active)});chosen.hidden=false;}
+   choices.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const id=a.dataset.choose,el=get(id);get('continent').value='';get('platform').value='';get('role').value='';filterRegions();selectRegion(id);el.scrollIntoView({block:'start'});el.querySelector('summary').focus({preventScroll:true})}));
+   function filterRegions(){const labels=['continent','platform','role'];let visible=0;for(const item of allRegions){item.hidden=!labels.every(k=>!get(k).value||item.dataset[k].split('|').includes(get(k).value));if(!item.hidden)visible++;}get('region-count').textContent='显示 '+visible+' 个区域';}
+   for(const k of ['continent','platform','role'])get(k).addEventListener('change',filterRegions);
+   function showCompare(){compare.replaceChildren();for(const id of selected){const el=get(id),card=document.createElement('article'),title=document.createElement('h3');card.className='compare-box';title.textContent=el.querySelector('summary').textContent.trim();card.append(title,el.querySelector('.region-copy').cloneNode(true));compare.append(card)}list('[data-compare]').forEach(b=>{b.checked=selected.has(b.value);b.disabled=!b.checked&&selected.size>=2});}
+   list('[data-compare]').forEach(b=>b.addEventListener('change',()=>{if(b.checked)selected.add(b.value);else selected.delete(b.value);showCompare()}));
+   allRegions.forEach(el=>el.addEventListener('toggle',()=>{if(el.open)choices.filter(x=>x.dataset.choose===el.id).forEach(x=>x.classList.add('on'));else choices.filter(x=>x.dataset.choose===el.id).forEach(x=>x.classList.remove('on'))}));
+   filterRegions();
+ }
+ const search=get('genre-search');if(search)search.addEventListener('input',()=>{let count=0;const q=search.value.trim().toLocaleLowerCase();for(const d of list('.genre')){d.hidden=!d.textContent.toLowerCase().includes(q);if(!d.hidden)count++}get('genre-count').textContent='显示 '+count+' 个品类'});
+ const checks=list('[data-stage-check]');function updateChecks(){if(get('stage-count'))get('stage-count').textContent='已核对 '+checks.filter(c=>c.checked).length+' / '+checks.length+' 个阶段'}for(const check of checks){try{check.checked=localStorage.getItem('roland-market-v1-'+check.value)==='1'}catch{}check.addEventListener('change',()=>{try{localStorage.setItem('roland-market-v1-'+check.value,check.checked?'1':'0')}catch{}updateChecks()})}updateChecks();
+ const remembered=new Map();addEventListener('beforeprint',()=>{for(const d of list('details.entry')){remembered.set(d,d.open);d.open=true}});addEventListener('afterprint',()=>{for(const [d,open] of remembered)d.open=open;remembered.clear()});
+})();</script></body></html>

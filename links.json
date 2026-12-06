@@ -59,25 +59,25 @@
     "id": "game-design",
     "name": "游戏策划分析案例集",
     "kind": "案例资料",
-    "url": "documents/game-design.pdf",
-    "version": "PDF",
-    "note": "阅读或下载。"
+    "url": "game-design.html",
+    "version": "2026-12",
+    "note": "在线阅读全文。"
   },
   {
     "id": "systems-and-balance",
     "name": "数值策划案例集",
     "kind": "案例资料",
-    "url": "documents/systems-and-balance.pdf",
-    "version": "PDF",
-    "note": "阅读或下载。"
+    "url": "systems-balance.html",
+    "version": "2026-12",
+    "note": "在线阅读全文。"
   },
   {
     "id": "ai-workflow",
-    "name": "AI 全链路生产 SOP",
+    "name": "Index 多 Agent 协作工作台",
     "kind": "案例资料",
-    "url": "documents/ai-workflow.pdf",
-    "version": "PDF",
-    "note": "阅读或下载。"
+    "url": "index-system.html",
+    "version": "2026-12",
+    "note": "不同助手在项目房间里接力，简报、分工和交付记录留给下一次迭代。"
   },
   {
     "id": "long-task-review",
@@ -237,5 +237,37 @@
     "url": "projects/boltgun-vr.html",
     "version": "v23.0.0",
     "note": "玩法、安装和手柄操作。"
+  },
+  {
+    "id": "do-not-arrive-play",
+    "name": "Do Not Arrive · 远离终点",
+    "kind": "浏览器试玩",
+    "url": "https://playground.google/g/OBi9Nu",
+    "version": "2026-12",
+    "note": "一款使用 Playground 制作的驾驶座视角公路恐怖生存游戏。车辆自动向前驶入浓雾，玩家需要把住方向，在三分钟的追逐压力下兼顾雾中路况、后视镜异常与车内设备操作，撑到最后。"
+  },
+  {
+    "id": "do-not-arrive-gdd",
+    "name": "远离终点 · 完整 GDD",
+    "kind": "案例资料",
+    "url": "do-not-arrive-gdd.html",
+    "version": "2026-12",
+    "note": "玩法、资产、压力曲线与验收场景。"
+  },
+  {
+    "id": "world-games",
+    "name": "世界游戏格局与中国团队出海",
+    "kind": "案例资料",
+    "url": "world-games.html",
+    "version": "2026-12",
+    "note": "按地区比较试发条件，查看发行方式、六个出海阶段和品类指标。"
+  },
+  {
+    "id": "do-not-arrive",
+    "name": "远离终点 · 作品介绍",
+    "kind": "游戏制作",
+    "url": "do-not-arrive.html",
+    "version": "2026-12",
+    "note": "一款使用 Playground 制作的驾驶座视角公路恐怖生存游戏。车辆自动向前驶入浓雾，玩家需要把住方向，在三分钟的追逐压力下兼顾雾中路况、后视镜异常与车内设备操作，撑到最后。"
   }
 ]
