@@ -2,10 +2,76 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>施浩然 Roland · 游戏与 AI 作品集</title><meta name="description" content="施浩然的游戏设计与 AI 产品实践。Time Decay、一路生花、Line、MAICA、工具链路、Monika Lab 与金融自动化作品和演示入口。"><meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="施浩然 Roland · 游戏与 AI 作品集"><meta property="og:description" content="施浩然的游戏设计与 AI 产品实践。Time Decay、一路生花、Line、MAICA、工具链路、Monika Lab 与金融自动化作品和演示入口。"><meta property="og:type" content="website"><meta property="og:url" content="https://rolandwinston.github.io/"><meta property="og:image" content="https://rolandwinston.github.io/assets/roots.webp">
-<link rel="icon" href="assets/roland-water-r.png" type="image/png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="projects.css"><link rel="stylesheet" href="showcase.css"><script src="app.js" defer></script></head><body>
+<link rel="icon" href="assets/roland-water-r.png" type="image/png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="projects.css"><link rel="stylesheet" href="showcase.css"><script src="app.js" defer></script><style>
+.journey { background: #f5f8fa; color: var(--ink); padding: clamp(48px, 6.5vw, 100px) 0; }
+.journey-layout { width: min(1120px, calc(100% - 80px)); margin: auto; display: grid; grid-template-columns: minmax(260px, 0.85fr) minmax(0, 1.65fr); gap: clamp(48px, 5vw, 72px); align-items: start; }
+.journey-intro { position: sticky; top: 32px; }
+.journey-range, .journey time { color: #38617a; font-size: 13px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.journey-range { margin: 0 0 10px; letter-spacing: .08em; }
+.journey h2 { margin: 0 0 24px; font-size: clamp(26px, 3.1vw, 36px); line-height: 1.3; }
+.journey p:not(.journey-range) { color: #3c5364; margin: 10px 0 0; font-size: 16px; line-height: 1.8; }
+.journey-list { margin: 0; padding: 0 0 0 23px; list-style: none; border-left: 1px solid #adc3d0; }
+.journey-list li { position: relative; }
+.journey-list li + li { margin-top: 20px; }
+.journey-list li::before { content: ""; position: absolute; left: -29px; top: 29px; width: 11px; height: 11px; background: #f5f8fa; border: 2px solid #48738b; border-radius: 50%; box-sizing: border-box; }
+.journey-list .journey-linked::before { background: #48738b; }
+.journey-list article { background: white; border: 1px solid #d8e2e9; border-radius: 8px; padding: 20px 26px; }
+.journey h3 { margin: 4px 0 0; font-size: 20px; line-height: 1.45; }
+.journey-list strong { display: block; color: var(--ink); }
+.journey-list a { display: inline-flex; gap: 8px; align-items: center; min-height: 44px; margin-top: 8px; color: #215b83; font-weight: 600; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 1023px) {
+  .journey-layout { width: min(700px, calc(100% - 40px)); grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .journey-intro { position: static; }
+  .journey-list { margin-left: 5px; padding-left: 18px; }
+  .journey-list li::before { left: -24px; }
+  .journey-list article { padding: 17px 18px; }
+  .journey h3 { font-size: 18px; }
+}
+</style>
+</head><body>
 <a class="skip" href="#main">跳到正文</a><header class="site-header"><a class="brand" href="#top" aria-label="施浩然 Roland 作品集首页"><span class="brand-logo"><img src="assets/roland-water-r.png" alt="" width="1254" height="1254"></span><span class="brand-name">ROLAND<small>施浩然 · PORTFOLIO</small></span></a><nav aria-label="主导航"><a href="#games">游戏作品</a><a href="#ai">AI 实践</a><a href="projects.html">项目分类</a><a href="links.html">全部入口 ↗</a></nav></header>
 <main id="main"><section class="hero" id="top"><img class="hero-photo" src="assets/ocean-horizon.webp" alt="" width="1920" height="1280" fetchpriority="high"><div class="hero-inner wrap"><div class="hero-edition"><span>ROLAND / SELECTED WORK</span><span>PORTFOLIO — 2026</span></div><div class="hero-copy"><p class="eyebrow"><span class="dot"></span> 目前站点：腾讯</p><h1>游戏设计 <span class="cross">×</span><br>AI 产品实践<span class="orange">.</span></h1><p class="hero-intro">我是施浩然，Roland，裁缝罗，随便哪个称呼都好。<br>AI时代先锋军，已经让AI成为和手脚同等重要的外置器官。</p><div class="actions"><a class="button solid" href="#games">看看我的作品 <span>↘</span></a><a class="text-link" href="#ai">AI 如何参与制作 <span>↗</span></a></div></div><div class="hero-rail" aria-label="直接试玩游戏"><span class="rail-label">PLAY THE WORK</span><a href="https://roland-game-portfolio.quirky-aphid-4979.chatgpt.site/play/time-decay/"><span>01</span>Time Decay <b>↗</b></a><a href="https://roland-game-portfolio.quirky-aphid-4979.chatgpt.site/play/roots/"><span>02</span>一路生花 <b>↗</b></a><a href="https://roland-game-portfolio.quirky-aphid-4979.chatgpt.site/play/line/"><span>03</span>Line <b>↗</b></a></div></div></section>
-<div class="chapter-strip"><div class="wrap"><span>游戏</span><i>+</i><span>设计</span><i>+</i><span>自动化生产</span><a href="#games">探索作品 <span>↓</span></a></div></div>
+<div class="chapter-strip"><div class="wrap"><span>游戏</span><i>+</i><span>设计</span><i>+</i><span>自动化生产</span><a href="#milestones">半年里程碑 <span>↓</span></a></div></div>
+<section id="milestones" class="journey" aria-labelledby="journey-title">
+  <div class="journey-layout">
+    <header class="journey-intro">
+      <p class="journey-range">2026 年 7 月 — 12 月</p>
+      <h2 id="journey-title">半年的第一次</h2>
+      <p>7 月开始找工作，8 月做了自己的第一款游戏。到 12 月，我已经和四个老朋友一起做过限时开发，做出了第一个 VR 模组，也开始在世纪鲲鹏做游戏和 AI 应用出海。</p>
+      <p>这半年还多了一件工具。做这个页面时，我就用自己做的 Index 找反重力商量文案和排版，再交给 Codex 实现。</p>
+    </header>
+    <ol class="journey-list" aria-label="2026 年下半年里程碑">
+      <li><article>
+        <time datetime="2026-07">7 月</time><h3>转向求职</h3>
+        <p>我申请了港科大红鸟夏令营，没能入选。那年夏天，我把重心转到了找工作上。</p>
+      </article></li>
+      <li class="journey-linked"><article>
+        <time datetime="2026-08">8 月</time><h3>第一次做游戏</h3>
+        <p>我的第一款游戏叫《Time Decay》。在游戏里，玩家靠工作挣来时间，消费时花掉的也是自己剩下的时间。</p>
+        <a href="games/time-decay.html">看《Time Decay》的玩法 <span aria-hidden="true">↗</span></a>
+      </article></li>
+      <li class="journey-linked"><article>
+        <time datetime="2026-09">9 月</time><h3>第一次参加 Game Jam</h3>
+        <p>我和四个老朋友用 48 小时做出了《一路生花》Roots lead Roads。玩家种下竹笋，等它长成平台，再踩着它往前走。</p>
+        <a href="games/roots.html">看《一路生花》和我的分工 <span aria-hidden="true">↗</span></a>
+      </article></li>
+      <li class="journey-linked"><article>
+        <time datetime="2026-10">10 月</time><h3>做出第一个 VR 模组</h3>
+        <p>第一次把 AI 用在 VR 开发上，我做出了《Boltgun VR mod》。戴上头显，右手持枪，左手挥链锯剑，两只手可以分开操作。</p>
+        <a href="projects/boltgun-vr.html">看 Boltgun VR 实机与操作 <span aria-hidden="true">↗</span></a>
+      </article></li>
+      <li><article>
+        <time datetime="2026-11">11 月</time><h3>入职世纪鲲鹏</h3>
+        <p>我加入腾讯子公司世纪鲲鹏，担任 AI 产品经理实习生，负责游戏和 AI 应用出海。</p>
+      </article></li>
+      <li><article>
+        <time datetime="2026-12">12 月</time><h3>一款新游戏，一套协作工具</h3>
+        <p><strong>Do Not Arrive</strong>学了一个月，我用 Playground 做出了这款驾驶恐怖游戏。坐在驾驶位上，既要看清雾里的路障，也得留意车后追来的东西。这是我第一次觉得，自己做出了一款比较标准的游戏。</p>
+        <p><strong>Index</strong>我还做了一个多 Agent 协作自动化生产系统。不同助手可以围绕同一个项目分工，讨论、任务和交付记录都留在项目房间里。</p>
+      </article></li>
+    </ol>
+  </div>
+</section>
 <nav class="catalog-home wrap" aria-label="项目分类"><a href="projects.html#games">游戏制作</a><a href="projects.html#ai">AI 应用</a><a href="projects.html#vr">VR 交互</a><a href="projects.html#writing">写作与案例分析</a><a href="projects.html#finance">金融自动化</a><a href="projects.html#community-sales">社群与销售</a><a href="projects.html">全部 13 个项目 ↗</a></nav><section class="section wrap" id="games"><div class="section-heading"><div><p class="eyebrow">01 / GAME PROJECTS</p><h2>游戏创作：3A大作，AI美术，AI代码，AI音乐。</h2></div></div><div class="game-music"><span>AI音乐 · Roots lead Roads</span><audio controls preload="metadata" aria-label="Roots lead Roads AI音乐"><source src="assets/roots-lead-roads-main-theme.mp3" type="audio/mpeg"></audio><a class="text-link" href="assets/roots-lead-roads-main-theme.mp3" target="_blank" rel="noopener">AI音乐 ↗</a></div>
 <div class="game-grid">
 <article class="game-card"><a class="game-image time-image" href="games/time-decay.html" aria-label="查看 Time Decay 项目"><img src="assets/time.webp" alt="Time Decay 开发版的钟表、时间余额与行动入口" width="640" height="360" loading="lazy"><span class="image-index">01</span><span class="image-arrow">↗</span></a><div class="card-meta"><span>个人项目 · AI 辅助开发</span><span>叙事 / 经营</span></div><h3><a href="games/time-decay.html">Time Decay <span>时陨</span></a></h3><p>人生第一款游戏，探讨时间与金钱的对应关系，与人生究竟有多少时间属于自己。</p><div class="card-links"><a href="https://roland-game-portfolio.quirky-aphid-4979.chatgpt.site/play/time-decay/">浏览器试玩 ↗</a><a href="games/time-decay.html">项目详情 ↗</a><a href="https://github.com/RolandWinston/time-decay/releases/tag/v0.95.5" target="_blank" rel="noopener noreferrer">发布版下载 ↗</a></div></article>
@@ -22,4 +88,4 @@
 <section class="section wrap materials" id="materials"><div><p class="eyebrow">04 / DESIGN NOTES</p><h2>设计过程，也在这里。</h2><p>规则拆解、数值实验与项目复盘，<br>补充作品画面之外的设计判断。</p></div><div class="material-list"><a href="documents/game-design.pdf" target="_blank" rel="noopener"><span>01</span><div><h3>游戏策划分析案例集</h3><p>玩法规则与体验拆解</p></div><b>PDF ↗</b></a><a href="documents/systems-and-balance.pdf" target="_blank" rel="noopener"><span>02</span><div><h3>数值策划案例集</h3><p>积分赛与 Time Decay 规则实验</p></div><b>PDF ↗</b></a><a href="documents/ai-workflow.pdf" target="_blank" rel="noopener"><span>03</span><div><h3>AI 全链路生产 SOP</h3><p>任务组织、素材规格与交付方法</p></div><b>PDF ↗</b></a></div></section>
 <section class="about-section wrap" id="about"><div class="about-visual"><img class="architecture-photo" src="assets/white-stairs.webp" alt="" loading="lazy"><div class="about-signature"><span class="about-logo"><img src="assets/roland-water-r.png" alt="Roland 水滴 R 标识" loading="lazy"></span><span>ROLAND<small>GAME DESIGN / AI PRACTICE</small></span></div></div><div class="about-copy"><p class="eyebrow">05 / ABOUT ME</p><h2>施浩然 <span>Roland</span></h2><p class="about-lead">大连海事大学 · 物联网工程本科<br>2023.09 — 2027.07</p><p>科技改变生活，世界如此简单。</p><p>个人AI工具链：Fable 5.1和Jev共决策，GPT6Astra与Deepseek落地实现想法。从游戏制作到自动化服务，兼具老板思维和员工思维，化梦想为现实。</p><p>如果有什么好的想法，欢迎随时交流</p><div class="about-contact" id="contact"><p class="eyebrow">LET’S TALK</p><h3>聊聊我/我们的下一件作品</h3><div class="contact-links"><a class="email" href="mailto:wymbtb1955@gmail.com">wymbtb1955@gmail.com <span>↗</span></a><a href="https://github.com/RolandWinston" target="_blank" rel="noopener noreferrer">GitHub / RolandWinston <span>↗</span></a></div></div></div></section>
 </main>
-<footer class="site-footer"><a class="footer-name" href="#top">ROLAND<span>•</span></a><p>施浩然 · 游戏设计与 AI 产品实践<br><span>作品资料更新至 2026 年 10 月</span></p><a href="#top">回到顶部 ↑</a></footer><div class="toast" role="status" aria-live="polite"></div></body></html>
+<footer class="site-footer"><a class="footer-name" href="#top">ROLAND<span>•</span></a><p>施浩然 · 游戏设计与 AI 产品实践<br><span>个人近况更新至 2026 年 12 月</span></p><a href="#top">回到顶部 ↑</a></footer><div class="toast" role="status" aria-live="polite"></div></body></html>
