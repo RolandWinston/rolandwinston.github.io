@@ -1,5 +1,13 @@
 [
   {
+    "id": "roots-field",
+    "name": "一路生花 · 标本手记版",
+    "kind": "浏览器试玩",
+    "url": "https://rolandwinston.github.io/games/roots-field.html",
+    "version": "2026.12",
+    "note": "中英文可切换，原比赛版单独保留。"
+  },
+  {
     "id": "time-decay-play",
     "name": "Time Decay · 时陨",
     "kind": "浏览器试玩",
