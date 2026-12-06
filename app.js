@@ -10,7 +10,7 @@
       await navigator.clipboard.writeText(address);
       toast.textContent = hosted ? '作品集链接已复制' : '本地预览地址已复制，仅此电脑可用';
     } catch {
-      toast.textContent = '复制不可用，请复制浏览器地址栏中的作品集网址。';
+      toast.textContent = '当前无法自动复制，请直接复制浏览器地址栏里的网址。';
     }
     toast.classList.add('visible');
     clearTimeout(timer);
